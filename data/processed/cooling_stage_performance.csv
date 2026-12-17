@@ -1,0 +1,25 @@
+Scenario,Model,Cooling Stage,MAE
+Increased noise,Classical inverse,Early,0.8441305647096181
+Increased noise,Classical inverse,Intermediate,8.411527807020002
+Increased noise,Classical inverse,Late,12.791800687994057
+Increased noise,Hybrid residual model,Early,0.855456271777777
+Increased noise,Hybrid residual model,Intermediate,7.529991420965494
+Increased noise,Hybrid residual model,Late,9.635122790357364
+Increased noise,Linear regression,Early,8.853719029710165
+Increased noise,Linear regression,Intermediate,8.014012470953286
+Increased noise,Linear regression,Late,12.67018215262977
+Increased noise,Random Forest,Early,0.8751254257553188
+Increased noise,Random Forest,Intermediate,7.5003514232992785
+Increased noise,Random Forest,Late,9.615930887914622
+Standard noise,Classical inverse,Early,0.28868954923584045
+Standard noise,Classical inverse,Intermediate,2.818966875975471
+Standard noise,Classical inverse,Late,8.291376738552719
+Standard noise,Hybrid residual model,Early,0.3026522858796241
+Standard noise,Hybrid residual model,Intermediate,3.5720835265263355
+Standard noise,Hybrid residual model,Late,5.753910083147467
+Standard noise,Linear regression,Early,8.924558553187726
+Standard noise,Linear regression,Intermediate,8.21392327393912
+Standard noise,Linear regression,Late,12.253671922510193
+Standard noise,Random Forest,Early,0.34328964664407047
+Standard noise,Random Forest,Intermediate,3.5926326243655935
+Standard noise,Random Forest,Late,5.765961097826641

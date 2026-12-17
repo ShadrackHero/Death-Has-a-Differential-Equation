@@ -1,0 +1,6 @@
+Metric,Value
+Mean Absolute Error (MAE),3.5957569981252835e-09
+Root Mean Squared Error (RMSE),4.577570072368269e-09
+Maximum Absolute Error,1.8527273937252176e-08
+Mean Relative Error (%),1.1062890679346165e-08
+Function Evaluations,374.0
